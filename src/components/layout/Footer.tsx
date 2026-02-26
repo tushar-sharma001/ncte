@@ -16,7 +16,7 @@ export function Footer() {
               <span className="font-headline font-extrabold text-3xl tracking-tighter">NCTE</span>
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed">
-              Leading the digital education revolution in North West Delhi. Providing certified professional courses and competitive exam coaching since 2012.
+              Leading the digital education revolution in North West Delhi since 2005. Over 15,000 students trained across two decades of excellence.
             </p>
             <div className="flex space-x-4">
               <Link href="#" className="h-10 w-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-primary hover:border-transparent transition-all"><Facebook size={18} /></Link>
@@ -33,7 +33,7 @@ export function Footer() {
               <li><Link href="/coaching" className="hover:text-primary transition-colors">SSC & Govt. Exams</Link></li>
               <li><Link href="/admissions" className="hover:text-primary transition-colors">Distance Admissions</Link></li>
               <li><Link href="/blog" className="hover:text-primary transition-colors">Career Insights</Link></li>
-              <li><Link href="/about" className="hover:text-primary transition-colors">Our Infrastructure</Link></li>
+              <li><Link href="/about" className="hover:text-primary transition-colors">20 Years Legacy</Link></li>
             </ul>
           </div>
 
@@ -43,9 +43,9 @@ export function Footer() {
             <ul className="space-y-4 text-sm text-slate-400">
               <li className="hover:text-primary cursor-default transition-colors">Python & Logic Building</li>
               <li className="hover:text-primary cursor-default transition-colors">Full Stack Web Design</li>
-              <li className="hover:text-primary cursor-default transition-colors">Data Analysis & Excel</li>
+              <li className="hover:text-primary cursor-default transition-colors">Data Science & AI Foundations</li>
+              <li className="hover:text-primary cursor-default transition-colors">Advanced Tally Prime</li>
               <li className="hover:text-primary cursor-default transition-colors">Digital Marketing Mastery</li>
-              <li className="hover:text-primary cursor-default transition-colors">Tally Prime with GST</li>
             </ul>
           </div>
 
@@ -70,9 +70,9 @@ export function Footer() {
         </div>
 
         <div className="border-t border-slate-900 pt-10 text-center">
-          <p className="text-xs text-slate-500 font-medium">
-            © {new Date().getFullYear()} North Computer Training & Education. <br className="md:hidden" /> 
-            Government Registered Institute. An ISO 9001:2015 Certified Center.
+          <p className="text-xs text-slate-500 font-medium tracking-tight">
+            © {new Date().getFullYear()} North Computer Training & Education. Founded in 2005. <br className="md:hidden" /> 
+            An ISO 9001:2015 Certified Government Registered Institute.
           </p>
         </div>
       </div>

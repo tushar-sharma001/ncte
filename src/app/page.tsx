@@ -1,7 +1,7 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight, BookOpen, Users, Trophy, ShieldCheck, CheckCircle, TrendingUp, Phone, Code, Database, Globe } from 'lucide-react';
+import { ArrowRight, Trophy, ShieldCheck, CheckCircle, TrendingUp, Phone, Code, Database, Globe } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -19,11 +19,6 @@ export default function Home() {
     { title: "Data Analysis", duration: "4 Months", icon: <Database />, desc: "Harness the power of data with Excel Macros and visualization tools.", trending: false },
   ];
 
-  const standardCourses = [
-    { title: "Tally with GST", duration: "4 Months", trending: true, desc: "Professional accounting with real-world GST filing training." },
-    { title: "Office Automation", duration: "3 Months", trending: false, desc: "Essential skills in MS Office, Internet, and Windows workflows." },
-  ];
-
   return (
     <div className="flex flex-col w-full">
       {/* Hero Section */}
@@ -38,38 +33,38 @@ export default function Home() {
             <div className="space-y-10 text-center lg:text-left animate-in fade-in slide-in-from-left duration-1000">
               <div className="space-y-4">
                 <Badge variant="outline" className="px-4 py-1.5 text-primary font-bold border-primary/20 bg-primary/5 rounded-full">
-                  Elite Learning Center • Govt. Registered
+                  Trusted Since 2005 • Govt. Registered
                 </Badge>
                 <h1 className="text-5xl md:text-6xl lg:text-7xl font-headline font-extrabold leading-[1.1] text-foreground">
-                  Master the <span className="gradient-text">Future</span> of Technology
+                  Empowering <span className="gradient-text">Generations</span> Through Tech
                 </h1>
                 <p className="text-xl text-muted-foreground max-w-xl mx-auto lg:mx-0 leading-relaxed">
-                  Join North West Delhi's premier institute for advanced computer training and government exam preparation. Practical, professional, and career-driven.
+                  Join North West Delhi's oldest and most prestigious institute for professional computer training. 20 years of excellence in building careers.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                 <Button size="lg" className="h-14 px-10 text-lg font-bold shadow-2xl shadow-primary/30 rounded-full" asChild>
-                  <Link href="/contact">Start Learning</Link>
+                  <Link href="/contact">Start Your Journey</Link>
                 </Button>
                 <Button size="lg" variant="outline" className="h-14 px-10 text-lg font-bold border-2 rounded-full hover:bg-slate-50" asChild>
-                  <Link href="/courses">Explore Courses</Link>
+                  <Link href="/courses">Explore Programs</Link>
                 </Button>
               </div>
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-8 pt-4 text-sm font-semibold text-muted-foreground/80">
                 <div className="flex items-center gap-2 bg-white/50 backdrop-blur-sm px-4 py-2 rounded-full border border-slate-100">
-                  <CheckCircle className="text-primary h-5 w-5" /> Skill Certification
+                  <CheckCircle className="text-primary h-5 w-5" /> Govt. Recognized
                 </div>
                 <div className="flex items-center gap-2 bg-white/50 backdrop-blur-sm px-4 py-2 rounded-full border border-slate-100">
-                  <CheckCircle className="text-primary h-5 w-5" /> Job Support
+                  <CheckCircle className="text-primary h-5 w-5" /> 100% Placement Support
                 </div>
               </div>
             </div>
             
             <div className="relative animate-in fade-in zoom-in duration-1000 delay-200">
-              <div className="relative z-10 rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.1)] border-[12px] border-white ring-1 ring-slate-100">
+              <div className="relative z-10 rounded-[3rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.1)] border-[12px] border-white ring-1 ring-slate-100">
                 <Image 
                   src={heroImage?.imageUrl || ""} 
-                  alt="NCTE Advanced Tech Lab"
+                  alt="NCTE Learning Center"
                   width={600}
                   height={500}
                   className="w-full h-full object-cover aspect-[4/3]"
@@ -82,32 +77,29 @@ export default function Home() {
                     <Trophy className="h-8 w-8 text-primary" />
                   </div>
                   <div>
-                    <p className="text-3xl font-bold text-foreground">5K+</p>
-                    <p className="text-xs text-muted-foreground font-bold uppercase tracking-wider">Certified Alumni</p>
+                    <p className="text-3xl font-bold text-foreground">15K+</p>
+                    <p className="text-xs text-muted-foreground font-bold uppercase tracking-wider">Skilled Students</p>
                   </div>
                 </div>
-              </div>
-              <div className="absolute top-1/4 -right-12 bg-accent p-4 rounded-2xl shadow-xl z-20 hidden md:block text-white rotate-12">
-                <Users className="h-8 w-8" />
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Featured Tech Courses */}
+      {/* Featured Programs */}
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
             <div className="space-y-4 text-center md:text-left">
-              <Badge className="bg-accent/10 text-accent hover:bg-accent/10 border-none font-bold">Featured Programs</Badge>
-              <h2 className="text-4xl md:text-5xl font-headline font-bold">Industry Standard Tech Courses</h2>
+              <Badge className="bg-accent/10 text-accent hover:bg-accent/10 border-none font-bold">Industry Standard</Badge>
+              <h2 className="text-4xl md:text-5xl font-headline font-bold">Featured Tech Courses</h2>
               <p className="text-muted-foreground max-w-xl">
-                Stay ahead in the digital economy with our most sought-after technical certifications.
+                Master high-demand skills with 20 years of teaching expertise.
               </p>
             </div>
             <Button variant="link" className="text-primary font-bold text-lg group" asChild>
-              <Link href="/courses">View All Courses <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" /></Link>
+              <Link href="/courses">Browse Catalog <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" /></Link>
             </Button>
           </div>
           
@@ -121,7 +113,7 @@ export default function Home() {
                   <div className="space-y-1">
                     <div className="flex justify-between items-center">
                       <CardTitle className="text-xl font-bold">{course.title}</CardTitle>
-                      {course.trending && <Badge className="bg-accent text-accent-foreground">Hot</Badge>}
+                      {course.trending && <Badge className="bg-accent text-accent-foreground">Popular</Badge>}
                     </div>
                     <CardDescription className="text-primary font-semibold">{course.duration}</CardDescription>
                   </div>
@@ -129,7 +121,7 @@ export default function Home() {
                 <CardContent className="space-y-6">
                   <p className="text-sm text-muted-foreground leading-relaxed">{course.desc}</p>
                   <Button className="w-full rounded-xl bg-white border border-slate-200 text-foreground hover:bg-primary hover:text-white group-hover:border-transparent transition-all" asChild>
-                    <Link href="/contact">Enquire Now</Link>
+                    <Link href="/contact">Apply Now</Link>
                   </Button>
                 </CardContent>
               </Card>
@@ -146,7 +138,7 @@ export default function Home() {
               <div className="absolute inset-0 bg-primary/10 rounded-3xl translate-x-4 translate-y-4 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform"></div>
               <Image 
                 src={aboutImage?.imageUrl || ""} 
-                alt="Professional Training Environment"
+                alt="20 Years of Excellence"
                 width={800}
                 height={600}
                 className="rounded-3xl shadow-xl relative z-10 border-4 border-white object-cover aspect-video"
@@ -155,22 +147,22 @@ export default function Home() {
             <div className="space-y-8">
               <div className="space-y-4">
                 <h2 className="text-4xl font-headline font-bold leading-tight">
-                  The Gold Standard in <br />
-                  <span className="text-primary">Practical Education</span>
+                  Two Decades of <br />
+                  <span className="text-primary">Educational Excellence</span>
                 </h2>
                 <div className="w-20 h-2 bg-accent rounded-full"></div>
               </div>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Since 2012, NCTE has been the cornerstone of technology education in Budh Vihar. We don't just teach software; we build careers through rigorous hands-on training.
+                Since 2005, North Computer Training & Education has been the cornerstone of technology education in Budh Vihar. We have proudly trained over 15,000 professionals and students.
               </p>
               <div className="grid grid-cols-2 gap-6 pt-4">
                 {[
-                  "Govt. ISO Certified",
-                  "1:1 Lab Session",
-                  "Expert Instructors",
-                  "Free Study Notes",
-                  "Daily Doubt Desk",
-                  "Live Projects"
+                  "ISO 9001:2015 Certified",
+                  "Est. 2005",
+                  "Senior Faculty",
+                  "Free Career Guides",
+                  "Bilingual Classes",
+                  "Practical Focus"
                 ].map((item) => (
                   <div key={item} className="flex items-center gap-3 text-sm font-bold text-foreground">
                     <div className="h-6 w-6 rounded-full bg-accent/20 flex items-center justify-center shrink-0">
@@ -181,7 +173,7 @@ export default function Home() {
                 ))}
               </div>
               <Button size="lg" className="rounded-full px-8" asChild>
-                <Link href="/about">Discover Our Story</Link>
+                <Link href="/about">Learn More About Us</Link>
               </Button>
             </div>
           </div>
@@ -197,9 +189,9 @@ export default function Home() {
             
             <div className="grid lg:grid-cols-2 gap-16 relative z-10 items-center">
               <div className="space-y-8">
-                <h2 className="text-4xl md:text-5xl font-headline font-bold leading-tight">Ready to Transform Your Skills?</h2>
+                <h2 className="text-4xl md:text-5xl font-headline font-bold leading-tight">Join North West Delhi's Most Trusted Institute</h2>
                 <p className="text-xl text-blue-100 leading-relaxed">
-                  Join hundreds of students currently upskilling with our expert faculty. Book a free demo class today.
+                  Join 15,000+ alumni who have transformed their careers with NCTE. Book your free counseling session today.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-6 pt-4">
                   <div className="flex items-center gap-4">
@@ -207,17 +199,8 @@ export default function Home() {
                       <Phone className="h-6 w-6 text-accent" />
                     </div>
                     <div>
-                      <p className="text-xs text-blue-200 uppercase font-bold tracking-widest">Call Counselor</p>
+                      <p className="text-xs text-blue-200 uppercase font-bold tracking-widest">Help Desk</p>
                       <p className="text-xl font-bold">9212277091</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-4">
-                    <div className="h-14 w-14 rounded-2xl bg-white/10 backdrop-blur-md flex items-center justify-center">
-                      <Users className="h-6 w-6 text-accent" />
-                    </div>
-                    <div>
-                      <p className="text-xs text-blue-200 uppercase font-bold tracking-widest">Visit Us</p>
-                      <p className="text-xl font-bold">Budh Vihar Phase-1</p>
                     </div>
                   </div>
                 </div>

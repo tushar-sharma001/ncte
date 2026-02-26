@@ -2,15 +2,15 @@
   "placeholderImages": [
     {
       "id": "hero-bg",
-      "description": "Students studying in a modern computer lab",
-      "imageUrl": "https://images.unsplash.com/photo-1662686439618-12cfd337c067?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb21wdXRlciUyMGVkdWNhdGlvbnxlbnwwfHx8fDE3NzIxMzQ0NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "computer education"
+      "description": "Indian students studying in a modern computer lab",
+      "imageUrl": "https://images.unsplash.com/photo-1523240715632-d984bb4b995e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxJbmRpYW4lMjBjb21wdXRlciUyMGVkdWNhdGlvbnxlbnwwfHx8fDE3NzIxMzQ0NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Indian computer student"
     },
     {
       "id": "about-image",
-      "description": "Professional training environment",
-      "imageUrl": "https://images.unsplash.com/photo-1762158007836-25d13ab34c1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjbGFzc3Jvb20lMjB0cmFpbmluZ3xlbnwwfHx8fDE3NzIxMzQ0NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "classroom training"
+      "description": "Professional Indian classroom training environment",
+      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxJbmRpYW4lMjBjbGFzc3Jvb20lMjB0cmFpbmluZ3xlbnwwfHx8fDE3NzIxMzQ0NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Indian classroom"
     },
     {
       "id": "course-office",
@@ -32,15 +32,15 @@
     },
     {
       "id": "blog-1",
-      "description": "Career after 12th",
-      "imageUrl": "https://images.unsplash.com/photo-1712249238948-325b6975825e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdHVkZW50JTIwY2FyZWVyfGVufDB8fHx8MTc3MjEzNDQ3MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "student career"
+      "description": "Indian student career after 12th",
+      "imageUrl": "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxJbmRpYW4lMjBzdHVkZW50JTIwY2FyZWVyfGVufDB8fHx8MTc3MjEzNDQ3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Indian student"
     },
     {
       "id": "blog-2",
-      "description": "Exam preparation",
-      "imageUrl": "https://images.unsplash.com/photo-1568650216809-bb1940087b58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxleGFtJTIwc3R1ZHl8ZW58MHx8fHwxNzcyMTM0NDcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "exam study"
+      "description": "Indian student exam preparation",
+      "imageUrl": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxleGFtJTIwc3R1ZHl8ZW58MHx8fHwxNzcyMTM0NDcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student study"
     }
   ]
 }
