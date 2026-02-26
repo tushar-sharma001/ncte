@@ -1,4 +1,3 @@
-
 import Link from 'next/link';
 import { Phone, MapPin, Mail, Facebook, Instagram, Youtube, GraduationCap } from 'lucide-react';
 
@@ -15,20 +14,20 @@ export function Footer() {
               </div>
               <span className="font-headline font-extrabold text-3xl tracking-tighter">NCTE</span>
             </Link>
-            <p className="text-slate-400 text-sm leading-relaxed">
+            <p className="text-slate-400 text-sm leading-relaxed font-medium">
               Leading the digital education revolution in North West Delhi since 2005. Over 15,000 students trained across two decades of excellence.
             </p>
             <div className="flex space-x-4">
-              <Link href="#" className="h-10 w-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-primary hover:border-transparent transition-all"><Facebook size={18} /></Link>
-              <Link href="#" className="h-10 w-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-primary hover:border-transparent transition-all"><Instagram size={18} /></Link>
-              <Link href="#" className="h-10 w-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-primary hover:border-transparent transition-all"><Youtube size={18} /></Link>
+              <Link href="#" className="h-10 w-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-primary hover:border-transparent transition-all shadow-sm"><Facebook size={18} /></Link>
+              <Link href="#" className="h-10 w-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-primary hover:border-transparent transition-all shadow-sm"><Instagram size={18} /></Link>
+              <Link href="#" className="h-10 w-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-primary hover:border-transparent transition-all shadow-sm"><Youtube size={18} /></Link>
             </div>
           </div>
 
           {/* Core Areas */}
           <div>
-            <h4 className="font-headline font-bold text-lg mb-8 text-white">Academic Wings</h4>
-            <ul className="space-y-4 text-sm text-slate-400">
+            <h4 className="font-headline font-bold text-lg mb-8 text-white border-l-2 border-primary pl-4">Academic Wings</h4>
+            <ul className="space-y-4 text-sm text-slate-400 font-medium">
               <li><Link href="/courses" className="hover:text-primary transition-colors">Tech Certifications</Link></li>
               <li><Link href="/coaching" className="hover:text-primary transition-colors">SSC & Govt. Exams</Link></li>
               <li><Link href="/admissions" className="hover:text-primary transition-colors">Distance Admissions</Link></li>
@@ -39,8 +38,8 @@ export function Footer() {
 
           {/* Flagship Courses */}
           <div>
-            <h4 className="font-headline font-bold text-lg mb-8 text-white">Flagship Courses</h4>
-            <ul className="space-y-4 text-sm text-slate-400">
+            <h4 className="font-headline font-bold text-lg mb-8 text-white border-l-2 border-primary pl-4">Elite Tech Programs</h4>
+            <ul className="space-y-4 text-sm text-slate-400 font-medium">
               <li className="hover:text-primary cursor-default transition-colors">Python & Logic Building</li>
               <li className="hover:text-primary cursor-default transition-colors">Full Stack Web Design</li>
               <li className="hover:text-primary cursor-default transition-colors">Data Science & AI Foundations</li>
@@ -51,8 +50,8 @@ export function Footer() {
 
           {/* Contact Details */}
           <div>
-            <h4 className="font-headline font-bold text-lg mb-8 text-white">Contact Center</h4>
-            <ul className="space-y-6 text-sm text-slate-400">
+            <h4 className="font-headline font-bold text-lg mb-8 text-white border-l-2 border-primary pl-4">Contact Center</h4>
+            <ul className="space-y-6 text-sm text-slate-400 font-medium">
               <li className="flex items-start gap-4">
                 <MapPin className="h-5 w-5 shrink-0 text-accent mt-1" />
                 <span>G-1/13, Budh Vihar Phase-1,<br />North West Delhi – 110086</span>
@@ -70,7 +69,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-slate-900 pt-10 text-center">
-          <p className="text-xs text-slate-500 font-medium tracking-tight">
+          <p className="text-xs text-slate-500 font-bold tracking-tight uppercase">
             © {new Date().getFullYear()} North Computer Training & Education. Founded in 2005. <br className="md:hidden" /> 
             An ISO 9001:2015 Certified Government Registered Institute.
           </p>
