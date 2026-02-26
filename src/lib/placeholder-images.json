@@ -2,44 +2,44 @@
   "placeholderImages": [
     {
       "id": "hero-bg",
-      "description": "Indian students studying in a modern computer lab",
-      "imageUrl": "https://images.unsplash.com/photo-1604177091072-b7b677a077f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxJbmRpYW4lMjBjb21wdXRlciUyMHN0dWRlbnR8ZW58MHx8fHwxNzcyMTM1NjkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "Indian computer student"
+      "description": "Professional Indian students in a modern high-tech computer lab",
+      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb21wdXRlciUyMGxhYiUyMGluZGlhfGVufDB8fHx8MTc3MjE1NjU0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer lab"
     },
     {
       "id": "about-image",
-      "description": "Professional Indian classroom training environment",
-      "imageUrl": "https://images.unsplash.com/photo-1719159381916-062fa9f435a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxJbmRpYW4lMjBjbGFzc3Jvb218ZW58MHx8fHwxNzcyMTM1NjkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "Indian classroom"
+      "description": "Professional Indian corporate training environment with adults",
+      "imageUrl": "https://images.unsplash.com/photo-1531482615713-2afd69097998?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxJbmRpYW4lMjBvZmZpY2UlMjB3b3JrZXJzfGVufDB8fHx8MTc3MjE1NjU0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corporate training"
     },
     {
       "id": "course-office",
-      "description": "Office automation software icon",
-      "imageUrl": "https://images.unsplash.com/photo-1580894895938-bd31a62ed8ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxvZmZpY2UlMjBzb2Z0d2FyZXxlbnwwfHx8fDE3NzIxMzQ0Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Professional accounting and office software interface",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMGRhc2hib2FyZHxlbnwwfHx8fDE3NzIxNTY1NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "office software"
     },
     {
       "id": "course-design",
-      "description": "Graphic design tools",
-      "imageUrl": "https://images.unsplash.com/photo-1572044162444-ad60f128bdea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncmFwaGljJTIwZGVzaWdufGVufDB8fHx8MTc3MjA2NTc3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Professional graphic design workstation",
+      "imageUrl": "https://images.unsplash.com/photo-1542744094-3a31f272c490?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb3Jwb3JhdGUlMjB3b3JrJTIwc3BhY2V8ZW58MHx8fHwxNzcyMTU2NTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "graphic design"
     },
     {
       "id": "course-code",
-      "description": "Coding on a laptop",
-      "imageUrl": "https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9ncmFtbWluZyUyMGNvZGV8ZW58MHx8fHwxNzcyMTM0NDcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Advanced programming code on high-res monitors",
+      "imageUrl": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2Z0d2FyZSUyMGRldmVsb3BtZW50fGVufDB8fHx8MTc3MjE1NjU0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "programming code"
     },
     {
       "id": "blog-1",
-      "description": "Indian student career after 12th",
-      "imageUrl": "https://images.unsplash.com/photo-1513258496099-48168024aec0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8SW5kaWFuJTIwc3R1ZGVudHxlbnwwfHx8fDE3NzIxMzU2OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "Indian student"
+      "description": "Professional Indian adult preparing for a career shift",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxJbmRpYW4lMjBwcm9mZXNzaW9uYWx8ZW58MHx8fHwxNzcyMTU2NTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Indian professional"
     },
     {
       "id": "blog-2",
-      "description": "Indian student exam preparation",
-      "imageUrl": "https://images.unsplash.com/photo-1547817752-c23df0357f18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdHVkZW50JTIwc3R1ZHl8ZW58MHx8fHwxNzcyMTM1NjkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Advanced study and examination preparation with technology",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb2xsYWJvcmF0aXZlJTIwd29ya3xlbnwwfHx8fDE3NzIxNTY1NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "student study"
     }
   ]
