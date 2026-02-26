@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, Trophy, ShieldCheck, CheckCircle, TrendingUp, Phone, Code, Database, Globe } from 'lucide-react';
@@ -60,9 +61,9 @@ export default function Home() {
             </div>
             
             <div className="relative animate-in fade-in zoom-in duration-1000 delay-200">
-              <div className="relative z-10 rounded-[3rem] overflow-hidden shadow-[0_32px_64px_rgba(0,0,0,0.12)] border-[12px] border-white ring-1 ring-slate-100">
+              <div className="relative z-10 rounded-[3rem] overflow-hidden shadow-[0_32px_64px_rgba(0,0,0,0.12)] border-[12px] border-white ring-1 ring-slate-100 bg-slate-100">
                 <Image 
-                  src={heroImage?.imageUrl || ""} 
+                  src={heroImage?.imageUrl || "https://picsum.photos/seed/ncte-hero/600/500"} 
                   alt="NCTE Learning Center"
                   width={600}
                   height={500}
@@ -87,7 +88,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Featured Programs - TECH FIRST */}
+      {/* Featured Programs */}
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
@@ -139,14 +140,16 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-24 items-center">
             <div className="relative group">
               <div className="absolute inset-0 bg-primary/10 rounded-[3rem] translate-x-6 translate-y-6 group-hover:translate-x-3 group-hover:translate-y-3 transition-transform"></div>
-              <Image 
-                src={aboutImage?.imageUrl || ""} 
-                alt="20 Years of Educational Excellence"
-                width={800}
-                height={600}
-                className="rounded-[3rem] shadow-2xl relative z-10 border-8 border-white object-cover aspect-video"
-                data-ai-hint="Indian classroom"
-              />
+              <div className="rounded-[3rem] shadow-2xl relative z-10 border-8 border-white overflow-hidden bg-slate-200">
+                <Image 
+                  src={aboutImage?.imageUrl || "https://picsum.photos/seed/ncte-about/800/600"} 
+                  alt="20 Years of Educational Excellence"
+                  width={800}
+                  height={600}
+                  className="w-full h-full object-cover aspect-video"
+                  data-ai-hint="Indian classroom"
+                />
+              </div>
             </div>
             <div className="space-y-10">
               <div className="space-y-6">

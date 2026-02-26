@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from 'next/link';
@@ -37,7 +38,7 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <Link href="/" className="flex items-center space-x-3 group">
-            <div className="relative h-14 w-14 flex items-center justify-center bg-white rounded-full overflow-hidden shadow-md border border-slate-100 transition-transform group-hover:scale-105">
+            <div className="relative h-14 w-14 flex items-center justify-center bg-white rounded-full overflow-hidden shadow-lg border border-slate-100 transition-transform group-hover:scale-105">
               <Image 
                 src="/logo.png" 
                 alt="NCTE Official Logo" 
@@ -89,8 +90,8 @@ export function Navbar() {
         <div className="flex flex-col h-full p-8 space-y-6">
           <div className="flex justify-between items-center">
              <div className="flex items-center gap-3">
-               <div className="h-10 w-10 relative bg-white rounded-full overflow-hidden border">
-                 <Image src="/logo.png" alt="Logo" width={40} height={40} className="object-contain p-1" />
+               <div className="h-12 w-12 relative bg-white rounded-full overflow-hidden border">
+                 <Image src="/logo.png" alt="Logo" width={48} height={48} className="object-contain p-1" />
                </div>
                <span className="font-headline font-extrabold text-2xl text-primary">NCTE</span>
              </div>
@@ -111,7 +112,7 @@ export function Navbar() {
           <div className="pt-8">
             <Button className="w-full h-14 text-lg font-bold rounded-2xl" asChild>
               <Link href="tel:9211678911" className="flex items-center justify-center gap-3">
-                <Phone size={20} /> Call Counselor
+                <Phone size={20} /> 9211678911
               </Link>
             </Button>
           </div>
