@@ -205,7 +205,7 @@ export default function Home() {
                     </div>
                     <div>
                       <p className="text-xs text-blue-200 uppercase font-bold tracking-widest">Admissions Desk</p>
-                      <p className="text-2xl font-extrabold tracking-tight">9212277091</p>
+                      <p className="text-2xl font-extrabold tracking-tight">9211678911</p>
                     </div>
                   </div>
                 </div>

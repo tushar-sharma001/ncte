@@ -1,11 +1,10 @@
-
 "use client";
 
 import { MessageCircle } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 export function WhatsAppButton() {
-  const whatsappUrl = "https://wa.me/919212277091?text=Hi, I am interested in computer courses at NCTE.";
+  const whatsappUrl = "https://wa.me/919211678911?text=Hi, I am interested in computer courses at NCTE.";
   
   return (
     <a 

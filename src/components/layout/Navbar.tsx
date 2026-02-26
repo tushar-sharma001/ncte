@@ -110,7 +110,7 @@ export function Navbar() {
           </div>
           <div className="pt-8">
             <Button className="w-full h-14 text-lg font-bold rounded-2xl" asChild>
-              <Link href="tel:9212277091" className="flex items-center justify-center gap-3">
+              <Link href="tel:9211678911" className="flex items-center justify-center gap-3">
                 <Phone size={20} /> Call Counselor
               </Link>
             </Button>

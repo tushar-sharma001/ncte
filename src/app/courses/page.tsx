@@ -1,7 +1,6 @@
-
 import { Card, CardHeader, CardTitle, CardContent, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { BookOpen, Clock, Award, CheckCircle, Code, Globe, Database, TrendingUp, Monitor, Calculator } from 'lucide-react';
+import { BookOpen, Clock, Award, CheckCircle, Code, Globe, Database, TrendingUp, Monitor, Calculator, Phone } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
@@ -93,7 +92,7 @@ export default function CoursesPage() {
             <p className="text-blue-100 text-lg max-w-xl leading-relaxed">Schedule a complimentary career mapping session with our principal instructors to align your skills with market demands.</p>
           </div>
           <Button size="lg" variant="secondary" className="font-extrabold h-16 px-10 rounded-2xl text-lg shadow-xl shrink-0 group relative z-10" asChild>
-            <Link href="tel:9212277091" className="flex items-center gap-3">
+            <Link href="tel:9211678911" className="flex items-center gap-3">
                <Phone size={24} /> Talk to Counselor
             </Link>
           </Button>

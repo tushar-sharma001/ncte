@@ -1,4 +1,3 @@
-
 import { Badge } from '@/components/ui/badge';
 import { InquiryForm } from '@/components/forms/InquiryForm';
 import { Phone, Mail, MapPin, Clock, Facebook, Instagram, Youtube } from 'lucide-react';
@@ -34,7 +33,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold mb-1">Direct Helpline</h3>
-                  <p className="text-muted-foreground text-lg font-medium">9212277091, 9211678911</p>
+                  <p className="text-muted-foreground text-lg font-medium">9211678911, 9212277091</p>
                   <p className="text-xs text-accent font-bold mt-1 uppercase tracking-wider">Available for WhatsApp Inquiries</p>
                 </div>
               </div>
