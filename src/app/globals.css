@@ -4,48 +4,48 @@
 @tailwind utilities;
 
 :root {
-  --background: 240 20% 98%;
-  --foreground: 230 40% 10%;
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
   --card: 0 0% 100%;
-  --card-foreground: 230 40% 10%;
+  --card-foreground: 222 47% 11%;
   --popover: 0 0% 100%;
-  --popover-foreground: 230 40% 10%;
-  --primary: 230 80% 50%;
-  --primary-foreground: 0 0% 100%;
-  --secondary: 240 10% 94%;
-  --secondary-foreground: 230 40% 15%;
-  --muted: 240 10% 94%;
-  --muted-foreground: 230 20% 45%;
-  --accent: 45 90% 60%;
-  --accent-foreground: 45 10% 10%;
-  --destructive: 0 84.2% 60.2%;
-  --destructive-foreground: 0 0% 98%;
-  --border: 240 15% 90%;
-  --input: 240 15% 90%;
-  --ring: 230 80% 50%;
-  --radius: 0.75rem;
+  --popover-foreground: 222 47% 11%;
+  --primary: 221 83% 53%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 210 40% 96%;
+  --secondary-foreground: 222 47% 11%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 38 92% 50%;
+  --accent-foreground: 222 47% 11%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 221 83% 53%;
+  --radius: 1rem;
 }
 
 .dark {
-  --background: 230 40% 5%;
-  --foreground: 0 0% 98%;
-  --card: 230 40% 8%;
-  --card-foreground: 0 0% 98%;
-  --popover: 230 40% 8%;
-  --popover-foreground: 0 0% 98%;
-  --primary: 230 80% 60%;
-  --primary-foreground: 230 40% 10%;
-  --secondary: 230 30% 15%;
-  --secondary-foreground: 0 0% 98%;
-  --muted: 230 30% 15%;
-  --muted-foreground: 230 20% 65%;
-  --accent: 45 90% 60%;
-  --accent-foreground: 45 10% 10%;
-  --destructive: 0 62.8% 30.6%;
-  --destructive-foreground: 0 0% 98%;
-  --border: 230 30% 20%;
-  --input: 230 30% 20%;
-  --ring: 230 80% 60%;
+  --background: 222 47% 5%;
+  --foreground: 210 40% 98%;
+  --card: 222 47% 8%;
+  --card-foreground: 210 40% 98%;
+  --popover: 222 47% 8%;
+  --popover-foreground: 210 40% 98%;
+  --primary: 217 91% 60%;
+  --primary-foreground: 222 47% 11%;
+  --secondary: 217 32% 17%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 217 32% 17%;
+  --muted-foreground: 215 20% 65%;
+  --accent: 38 92% 50%;
+  --accent-foreground: 222 47% 11%;
+  --destructive: 0 62% 30%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 217 32% 20%;
+  --input: 217 32% 20%;
+  --ring: 224 76% 48%;
 }
 
 @layer base {
@@ -69,4 +69,8 @@
   0% { transform: translateY(0px); }
   50% { transform: translateY(-10px); }
   100% { transform: translateY(0px); }
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent;
 }
